@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11111b">
+  <meta name="description" content="Challenge the computer in a playful game of rock, paper, scissors.">
+  <title>Rock Paper Scissors — Handshake</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Handshake home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>handshake<span class="brand-dot">.</span></span>
+      </a>
+      <div class="topbar-note"><span class="live-dot" aria-hidden="true"></span> THE CLASSIC SHOWDOWN</div>
+      <button class="reset-button" id="reset-button" type="button">
+        <span aria-hidden="true">↻</span> Reset game
+      </button>
+    </header>
+
+    <section class="intro" aria-labelledby="game-title">
+      <p class="eyebrow"><span>✦</span> READY, SET, THROW</p>
+      <h1 id="game-title">A little <span>friendly</span><br>competition.</h1>
+      <p class="intro-copy">Pick your move. Read your rival. Claim your glory.</p>
+    </section>
+
+    <section class="scoreboard" aria-label="Scoreboard">
+      <div class="score-side player-score">
+        <span class="score-label">YOU</span>
+        <span class="score-number" id="player-score">0</span>
+      </div>
+      <div class="score-divider" aria-hidden="true">
+        <span class="score-divider-line"></span>
+        <span class="vs-badge">VS</span>
+        <span class="score-divider-line"></span>
+      </div>
+      <div class="score-side computer-score">
+        <span class="score-label">COMPUTER</span>
+        <span class="score-number" id="computer-score">0</span>
+      </div>
+    </section>
+
+    <section class="arena" aria-label="Round results">
+      <div class="fighter">
+        <div class="gesture-display player-gesture" id="player-gesture" aria-label="Your move">✊</div>
+        <span class="fighter-name">YOU</span>
+      </div>
+      <div class="round-center">
+        <span class="round-sparkle" aria-hidden="true">✦</span>
+        <p id="round-message" aria-live="polite">Make your move!</p>
+        <span class="round-caption" id="round-caption">CHOOSE YOUR FIRST MOVE</span>
+      </div>
+      <div class="fighter">
+        <div class="gesture-display computer-gesture" id="computer-gesture" aria-label="Computer's move">✊</div>
+        <span class="fighter-name">RIVAL</span>
+      </div>
+    </section>
+
+    <section class="move-picker" aria-labelledby="move-title">
+      <div class="picker-heading">
+        <h2 id="move-title">What's your move?</h2>
+        <span class="picker-hint">CHOOSE ONE</span>
+      </div>
+      <div class="move-options">
+        <button class="move-card" type="button" data-move="rock" aria-label="Choose rock">
+          <span class="move-emoji" aria-hidden="true">✊</span>
+          <span class="move-name">Rock</span>
+          <span class="move-detail">The solid choice</span>
+        </button>
+        <button class="move-card" type="button" data-move="paper" aria-label="Choose paper">
+          <span class="move-emoji" aria-hidden="true">✋</span>
+          <span class="move-name">Paper</span>
+          <span class="move-detail">Cover your bases</span>
+        </button>
+        <button class="move-card" type="button" data-move="scissors" aria-label="Choose scissors">
+          <span class="move-emoji" aria-hidden="true">✌️</span>
+          <span class="move-name">Scissors</span>
+          <span class="move-detail">Cut to the chase</span>
+        </button>
+      </div>
+    </section>
+
+    <footer class="game-footer">
+      <span><span class="footer-star" aria-hidden="true">✳</span> ROCK <span>·</span> PAPER <span>·</span> SCISSORS</span>
+      <span class="footer-tip">No hard feelings. <span aria-hidden="true">☺</span></span>
+    </footer>
+  </main>
+</body>
+</html>
